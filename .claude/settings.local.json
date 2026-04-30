@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sqlite3 \"C:\\\\Users\\\\ollie\\\\PycharmProjects\\\\BSAN400_Scout\\\\tool_files\\\\company.db\" \".schema\")",
+      "Bash(python3)"
+    ]
+  }
+}
